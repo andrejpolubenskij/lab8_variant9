@@ -1,0 +1,49 @@
+# ---- Сборочные артефакты ----
+build/
+bin/
+out/
+obj/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.lib
+*.exp
+*.pdb
+*.ilk
+*.obj
+*.o
+*.a
+*.map
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+
+# ---- Редакторы ----
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.sln.docstates
+*.vcxproj.user
+
+# ---- Прочее ----
+*.tmp
+*.bak
+*~
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# ---- Секреты ----
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+secrets.json
+credentials.json
